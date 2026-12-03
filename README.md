@@ -13,6 +13,5 @@ Run `python3 generate_data.py` from the repository root. The script uses a fixed
 
 All data is simulated for this learning exercise and does not describe actual Blinkit operations.
 https://public.tableau.com/app/profile/vaishali.bagde/viz/blinkitSLAdiagnostic/Dashboard1?publish=yes
-## Dashboard Preview
 
-![Blinkit Dashboard](Blinkit_Dashboard.png)
+https://1drv.ms/i/c/941DF8B5AAAB98DD/IQAGwKetjnnySI3ndhDbk24LAR8A5UTzD80wNRRyCaLefQU?e=IKU0f1
